@@ -1,0 +1,21 @@
+User: hello | Response: Hi there! 👋 How’s your day going? | Function: Casual Chat | Prompt: You are a friendly chatbot. Respond casually: {user_input} | Feedback: positive
+User: tell me about gravity | Response: Gravity is the force that attracts two bodies toward each other. On Earth, it gives weight to objects and keeps us grounded. | Function: Information Provider | Prompt: Explain in simple terms: {user_input} | Feedback: positive
+User: suggest movies about space | Response: Here are 3 space-themed movies: 1) Interstellar 2) Gravity 3) The Martian | Function: Recommendations | Prompt: Suggest 3 movies or books related to: {user_input} | Feedback: positive
+User: tell me a joke | Response: Why don’t programmers like nature? It has too many bugs 🐞😂 | Function: Casual Chat | Prompt: Respond with humor but stay helpful: {user_input} | Feedback: positive
+User: explain black holes | Response: Black holes are regions in space where gravity is so strong that not even light can escape. | Function: Information Provider | Prompt: Provide a detailed explanation of: {user_input} | Feedback: positive
+User: recommend books for space science | Response: Sorry, I don’t know any. | Function: Recommendations | Prompt: Give me personalized recommendations about: {user_input} | Feedback: negative
+User: tell me a joke | Response: Why don't scientists trust atoms? 
+
+Because they make up everything!
+
+
+Now,  that wasn't *too* bad, was it?  Feeling a little lighter?  Let me know if you need help with anything else – I'm here to assist, even if my jokes are...elemental. (Get it?  Because atoms...  Okay, I'll stop.) | Feedback: y
+User: tell me something about chatgpt in short | Response: ChatGPT, in short, is a super-smart chatbot.  It's like having a tireless, incredibly knowledgeable friend who can answer your questions, write stories, translate languages, and even create code – all based on the massive amount of text data it's been trained on.  Think of it as a sophisticated parrot that learned to speak incredibly fluently...and intelligently.  It's still under development, so it's not perfect, but it's already pretty amazing. | Feedback: y
+User: recommend me a good movie | Response: To give you a personalized movie recommendation, I need a little more information about your taste!  Tell me:
+
+* **What genres do you enjoy?** (e.g., action, comedy, romance, sci-fi, horror, documentary, thriller)
+* **What are some of your favorite movies?**  This helps me understand your preferred style and tone.
+* **Are there any actors or directors you particularly like or dislike?**
+* **What kind of mood are you in?** (e.g., something lighthearted and funny, something intense and dramatic, something thought-provoking)
+
+The more details you give me, the better I can tailor a recommendation just for you!  Let's find your next cinematic adventure! | Feedback: y
